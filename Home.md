@@ -9,7 +9,7 @@ I'll describe here the simple way to install Krypton on your dev workstation.
     "$(ProjectDir)..\GacUtil.exe" -i "$(TargetPath)" /f
 
 3. You may find me silly but reboot your computer. Believe me reboot it ! (that enables Windows to take account of the newly registered dlls in GAC to have proper design time support)
-4. In you solution just add the Krypton projects or in the toolbox, right click then choose elements and select all the Krypton components.
+4. In you solution just add the Krypton projects in your solution or right click in the toolbox and choose add elements to select all the Krypton components.
 
 Okay an installer would be easier but this is how I currently work :)
 Have fun !
